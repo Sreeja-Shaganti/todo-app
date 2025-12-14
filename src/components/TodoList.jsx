@@ -6,6 +6,7 @@ const TodoList = ({ todos, onToggle, onDelete }) => {
       <div className="empty-state">
         <div className="empty-icon">📝</div>
         <p>No todos yet. Add one above to get started! 🎉</p>
+        <p>added new line</p>
       </div>
     )
   }
